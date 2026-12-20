@@ -2,40 +2,28 @@
 
 **Applied AI & Machine Learning | Python, AI Agents & Data Pipelines**
 
-I build AI tools and data workflows in Python and SQL. I’m especially interested in making AI-generated changes easy to test, review, and undo.
+I build AI tools and data workflows with Python and SQL, with a focus on making automated decisions easy to test, review, and undo.
 
-[LinkedIn](https://www.linkedin.com/in/aumansh-vijayendra-gupta-5aa951269/)
+[Portfolio and case studies](https://portfolio-website-chi-rose-14.vercel.app/projects) · [LinkedIn](https://www.linkedin.com/in/aumansh-vijayendra-gupta-5aa951269/)
 
-## Selected projects
+## Live projects
 
-### [SeismoTrace](https://github.com/AUMANSH/SeismoTrace)
+| Project | What to try | |
+| --- | --- | --- |
+| [SeismoTrace](https://github.com/AUMANSH/SeismoTrace) | Explore near-real-time USGS earthquakes, compare saved event revisions, or analyze your own CSV in the browser. | [Open dashboard](https://aumansh.github.io/SeismoTrace/dist/index.html) |
+| [Agentic Data Migration Workbench](https://github.com/AUMANSH/Agentic-Data-Migration-Planner-and-Reconciliation-Workbench) | Walk through a sample migration with a dry run, human approval, reconciliation, and rollback. Custom schema editing and Gemini drafts are available locally or in protected Preview, not in the public demo. | [Open sample demo](https://agentic-data-migration-planner-and.vercel.app/) |
+| [Code Atlas Lab](https://github.com/AUMANSH/Code-Atlas-Lab) | Compare Python dependency snapshots from two public Pallets Click commits, or open your own Graphify JSON locally. | [Open explorer](https://aumansh.github.io/Code-Atlas-Lab/) |
+| [FlowLens](https://github.com/AUMANSH/FlowLens) | Run person detection on local media in your browser and review flagged activity with optional door-log context. It does not identify people or decide access. | [Open workspace](https://aumansh.github.io/FlowLens/demo.html) |
 
-A React earthquake dashboard with a 3D globe powered by live USGS data. Compare event revisions from saved snapshots or analyze your own numbers and CSV files in the browser.
+## Evaluation and data engineering labs
 
-[Open the live dashboard](https://aumansh.github.io/SeismoTrace/dist/index.html?v=45e94308e50f)
-
-### [Policy RAG Eval Lab](https://github.com/AUMANSH/Policy-RAG-Eval-Lab)
-
-An offline Python benchmark that compares keyword retrieval with version and plan filtering. It checks whether answers cite the right policy and abstain when the source doesn't support an answer.
-
-### [OrderFlow Data Quality Lab](https://github.com/AUMANSH/OrderFlow-Data-Quality-Lab)
-
-A Python and SQLite pipeline that handles duplicate and late order events, quarantines invalid records, and generates a data quality report. Rerunning the same batch doesn't double-count orders.
-
-
-### [Agentic Data Migration & Reconciliation Workbench](https://github.com/AUMANSH/Agentic-Data-Migration-Planner-and-Reconciliation-Workbench)
-
-A migration prototype built with **Python, FastAPI, SQLite, and Gemini**. The agent proposes schema mappings. A deterministic dry run checks the plan before human approval. Reconciliation checks the output, and rollback lets the reviewer undo a run.
-
-[View the demo](https://agentic-data-migration-planner-and.vercel.app) · [Read the code and setup guide](https://github.com/AUMANSH/Agentic-Data-Migration-Planner-and-Reconciliation-Workbench)
-
-### [Inference-Time Scaling Calculator](https://pai.stanford.edu/pai1/portfolio/ZsPnyyt3CRdp9An3EWIRiTTKCZd2/inference-time)
-
-An interactive project from Stanford’s **Probability for AI** course. It estimates how many independent attempts you need to reach a chosen probability of at least one success. The estimate depends on the independence assumption.
+- [Policy RAG Eval Lab](https://github.com/AUMANSH/Policy-RAG-Eval-Lab): an offline benchmark comparing keyword retrieval with version and plan filtering, with checks for citations and abstention.
+- [OrderFlow Data Quality Lab](https://github.com/AUMANSH/OrderFlow-Data-Quality-Lab): an incremental Python and SQLite pipeline that handles late and duplicate orders, quarantines invalid rows, and produces a data-quality report.
+- [Inference-Time Scaling Calculator](https://pai.stanford.edu/pai1/portfolio/ZsPnyyt3CRdp9An3EWIRiTTKCZd2/inference-time): a Stanford Probability for AI course project that estimates retry counts under an independence assumption.
 
 ## Open-source work
 
 - [Docling Pipelines](https://github.com/docling-project/docling-pipelines/pull/845): proposed a fix for Milvus schema handling when a binary vector dimension is missing.
 - [infomeasure](https://github.com/cbueth/infomeasure/pull/59): proposed block resampling and circular-shift methods for time-series data.
 
-**Core tools:** Python · SQL · FastAPI · LangChain · Spark
+**Core tools:** Python · SQL · FastAPI · SQLite · React · TypeScript
