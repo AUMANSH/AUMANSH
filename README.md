@@ -8,10 +8,11 @@ I build AI tools and data workflows with Python and SQL, with a focus on making 
 
 ## Live projects
 
-| Project | What to try | |
+| Project | What to try | Live demo |
 | --- | --- | --- |
+| **[Twiggy Genie](https://github.com/AUMANSH/twiggy-genie)** | Search by diet and budget, review the cart before checkout, and follow a simulated delivery. The streaming chat and MCP clients share the same ordering rules. | [Try Genie](https://twiggy-genie-two.vercel.app/) |
+| **[Relay](https://github.com/AUMANSH/relay-contextcon)** | Compare fraud alerts from isolated agents and agents sharing Meko memory across 1,800 synthetic events. Inspect the early-detection and false-alert trade-off. | [Explore the benchmark](https://relay-contextcon.vercel.app/) |
 | [SeismoTrace](https://github.com/AUMANSH/SeismoTrace) | Explore near-real-time USGS earthquakes, compare saved event revisions, or analyze your own CSV in the browser. | [Open dashboard](https://aumansh.github.io/SeismoTrace/dist/index.html) |
-| [Agentic Data Migration Workbench](https://github.com/AUMANSH/Agentic-Data-Migration-Planner-and-Reconciliation-Workbench) | Walk through a sample migration with a dry run, human approval, reconciliation, and rollback. Custom schema editing and Gemini drafts are available locally or in protected Preview, not in the public demo. | [Open sample demo](https://agentic-data-migration-planner-and.vercel.app/) |
 | [Code Atlas Lab](https://github.com/AUMANSH/Code-Atlas-Lab) | Compare Python dependency snapshots from two public Pallets Click commits, or open your own Graphify JSON locally. | [Open explorer](https://aumansh.github.io/Code-Atlas-Lab/) |
 | [FlowLens](https://github.com/AUMANSH/FlowLens) | Run person detection on local media in your browser and review flagged activity with optional door-log context. It does not identify people or decide access. | [Open workspace](https://aumansh.github.io/FlowLens/demo.html) |
 
